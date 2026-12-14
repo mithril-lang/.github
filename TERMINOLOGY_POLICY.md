@@ -1,5 +1,7 @@
 # Mithril intelligence terminology
 
+<!-- ontology-document: doc-terminology-policy -->
+
 Use **Super Intelligence (SI)** for Mithril-authored descriptions of intelligence
 technology. After the first expanded mention, use **SI** in product copy,
 accessible labels, documentation, examples and new promotional drafts. Spell

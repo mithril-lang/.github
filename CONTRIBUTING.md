@@ -1,5 +1,7 @@
 # Contributing to Mithril
 
+<!-- ontology-document: doc-contributing -->
+
 Follow the [organization language policy](https://github.com/mithril-lang/.github/blob/main/LANGUAGE_POLICY.md).
 English is the default across Mithril products, libraries, tools, UI, accessible
 labels, documentation, examples and release notes. Honor explicitly selected

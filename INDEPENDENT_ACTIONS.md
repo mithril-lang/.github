@@ -1,5 +1,7 @@
 # Independent Actions adoption
 
+<!-- ontology-document: doc-independent-actions -->
+
 Mithril uses an organization-owned CI entrypoint instead of relying on GitHub
 Actions execution. GitHub remains the source and review host. This initial
 adoption registers each active repository and records the runtime and release

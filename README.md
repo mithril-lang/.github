@@ -1,5 +1,7 @@
 # Mithril organization defaults
 
+<!-- ontology-document: doc-readme -->
+
 [Language policy](LANGUAGE_POLICY.md): English is the default across the
 `mithril-lang` organization; explicit localization and source-data languages are
 preserved.

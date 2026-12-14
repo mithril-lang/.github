@@ -1,5 +1,7 @@
 # Mithril organization language policy
 
+<!-- ontology-document: doc-language-policy -->
+
 English is the default language across repositories owned by `mithril-lang`.
 This applies to products, libraries, tools, documentation, examples, API and CLI
 messages, user-interface copy, accessible names, and release notes.

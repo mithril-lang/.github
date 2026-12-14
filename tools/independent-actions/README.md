@@ -1,5 +1,7 @@
 # Independent source qualification profiles
 
+<!-- ontology-document: doc-tools-independent-actions-readme -->
+
 `repositories.json` is the immutable organization-owned allowlist for the
 standalone source runner. A repository may retain one legacy profile entry or
 declare a `profiles` map plus an optional `defaultProfile`. Existing single

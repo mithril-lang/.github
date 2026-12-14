@@ -1,5 +1,7 @@
 # Organization policy repository
 
+<!-- ontology-document: doc-agents -->
+
 Maintain LANGUAGE_POLICY.md and CONTRIBUTING.md in English. The organization
 uses English as the default for product and library surfaces, documentation,
 examples, accessible labels and release notes. Honor explicit localization and
